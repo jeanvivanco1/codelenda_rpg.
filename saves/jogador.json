@@ -1,0 +1,13 @@
+{
+  "nome": "Teste",
+  "level": 2,
+  "xp": 25,
+  "quests_completas": [
+    "cond_02",
+    "loop_01",
+    "lista_01",
+    "poo_01",
+    "poo_02"
+  ],
+  "titulo": "Iniciante Pythônico"
+}
