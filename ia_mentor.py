@@ -6,7 +6,7 @@ import os
 from anthropic import Anthropic
 
 # Busca a chave da variável de ambiente
-client = Anthropic(api_key=os.environ.get("ANTHROPIC_API_KEY", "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"))
+client = Anthropic(api_key=os.environ.get("ANTHROPIC_API_KEY", ))
 
 SYSTEM_PROMPT = """Você é o Mestre Py, um sábio ancião mago especialista em Python que vive dentro de um RPG de aprendizado chamado CodeLenda RPG.
 
